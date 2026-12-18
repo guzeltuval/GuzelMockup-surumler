@@ -1,3 +1,9 @@
+v1.0.0-b4 · 2026-12-18
+- Makette "eser" smart object'i yoksa bulunan smart object'ler listelenir; seçilen ad oturum boyunca kullanılır ve bir daha sorulmaz.
+- Süreç > Smart object adı: oturum için geçerli smart object adı değiştirilebilir (virgülle birden çok ad).
+- Açılışta yeni sürüm denetimi: yeni sürümlerin notları gösterilir, "İndir" sürüm sayfasını tarayıcıda açar.
+- Hakkında penceresinde sürüm notları ve "Güncellemeleri denetle".
+
 v1.0.0-b3 · 2026-12-16
 - Hazır dosya adı şablonları; şablonda uzantı yok, biçim listeden seçilir (JPG, WEBP, AVIF, PNG).
 - Çark düğmesiyle kalite, hız ve JPG arka plan ayarları.

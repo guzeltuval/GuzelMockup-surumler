@@ -1,5 +1,12 @@
 [
   {
+    "tag": "v1.0.0-b4",
+    "build": 4,
+    "date": "2026-12-18",
+    "notes": "- Makette \"eser\" smart object'i yoksa bulunan smart object'ler listelenir; seçilen ad oturum boyunca kullanılır ve bir daha sorulmaz.\n- Süreç > Smart object adı: oturum için geçerli smart object adı değiştirilebilir (virgülle birden çok ad).\n- Açılışta yeni sürüm denetimi: yeni sürümlerin notları gösterilir, \"İndir\" sürüm sayfasını tarayıcıda açar.\n- Hakkında penceresinde sürüm notları ve \"Güncellemeleri denetle\".",
+    "url": "https://github.com/guzeltuval/GuzelMockup/releases/tag/v1.0.0-b4"
+  },
+  {
     "tag": "v1.0.0-b3",
     "build": 3,
     "date": "2026-12-16",
