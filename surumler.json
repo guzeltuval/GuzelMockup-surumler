@@ -1,0 +1,16 @@
+[
+  {
+    "tag": "v1.0.0-b3",
+    "build": 3,
+    "date": "2026-12-16",
+    "notes": "- Hazır dosya adı şablonları; şablonda uzantı yok, biçim listeden seçilir (JPG, WEBP, AVIF, PNG).\n- Çark düğmesiyle kalite, hız ve JPG arka plan ayarları.\n- Durdur artık duraklatır; Devam kaldığı yerden sürdürür, Baştan sıfırlar.\n- \"Bir daha sorma\" oturum boyunca geçerli; yeni görsel/maket eklenince yeniden sorar.\n- Sol altta ilerleme ve tahmini kalan süre; pencere ekranı kaplayarak açılır.\n- Görsel ve maket kartları aynı boyda; form öğeleri aynı yükseklikte; yardım ikonlu düğme.\n- Çıktılara EXIF ya da meta bilgi yazılmaz.",
+    "url": "https://github.com/guzeltuval/GuzelMockup/releases/tag/v1.0.0-b3"
+  },
+  {
+    "tag": "v1.0.0-b2",
+    "build": 2,
+    "date": "2026-12-16",
+    "notes": "- İlk sürüm: görseller ve PSD maketleri, lightbox, şablonlu kayıt, Windows tek exe.",
+    "url": "https://github.com/guzeltuval/GuzelMockup/releases/tag/v1.0.0-b2"
+  }
+]

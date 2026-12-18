@@ -1,0 +1,11 @@
+v1.0.0-b3 · 2026-12-16
+- Hazır dosya adı şablonları; şablonda uzantı yok, biçim listeden seçilir (JPG, WEBP, AVIF, PNG).
+- Çark düğmesiyle kalite, hız ve JPG arka plan ayarları.
+- Durdur artık duraklatır; Devam kaldığı yerden sürdürür, Baştan sıfırlar.
+- "Bir daha sorma" oturum boyunca geçerli; yeni görsel/maket eklenince yeniden sorar.
+- Sol altta ilerleme ve tahmini kalan süre; pencere ekranı kaplayarak açılır.
+- Görsel ve maket kartları aynı boyda; form öğeleri aynı yükseklikte; yardım ikonlu düğme.
+- Çıktılara EXIF ya da meta bilgi yazılmaz.
+
+v1.0.0-b2 · 2026-12-16
+- İlk sürüm: görseller ve PSD maketleri, lightbox, şablonlu kayıt, Windows tek exe.
